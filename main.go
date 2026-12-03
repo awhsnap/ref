@@ -66,6 +66,9 @@ func main() {
 	mux.HandleFunc("GET /{$}", func(w http.ResponseWriter, r *http.Request) {
 		http.ServeFileFS(w, r, static, "landing.html")
 	})
+	mux.HandleFunc("GET /refer", func(w http.ResponseWriter, r *http.Request) {
+		http.ServeFileFS(w, r, static, "refer.html")
+	})
 	mux.HandleFunc("GET /app", func(w http.ResponseWriter, r *http.Request) {
 		http.ServeFileFS(w, r, static, "index.html")
 	})

@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Lakeshore Pre-Owned · Refer a friend, get $300</title>
+  <meta name="description" content="Send a friend to Lakeshore Pre-Owned. When they drive home, you get $300 cash and they get $500 off." />
+  <meta name="theme-color" content="#0b3d91" />
+  <link rel="stylesheet" href="/refer.css" />
+</head>
+<body data-biz="auto">
+  <!--
+    Customer-facing referral page. One file, two sample businesses:
+      /refer            -> Lakeshore Pre-Owned (car dealership, default)
+      /refer?biz=cafe   -> Corner 41 Cafe (neighborhood cafe)
+    The dealership copy below is the no-JavaScript fallback; refer.js swaps
+    every [data-k] element for the chosen business. Both businesses are made up.
+  -->
+
+  <header class="nav" id="nav">
+    <a class="logo" href="#top"><span class="logo-mark" data-k="logoMark">L</span><span data-k="name">Lakeshore Pre-Owned</span></a>
+    <nav class="nav-links">
+      <a href="#how">How it works</a>
+      <a href="#rewards">Rewards</a>
+      <a href="#stories">Stories</a>
+    </nav>
+    <button class="btn btn-primary btn-sm" data-open="link">Get my link</button>
+  </header>
+
+  <!-- 1. HERO -->
+  <section class="hero" id="top">
+    <div class="hero-bg" aria-hidden="true">
+      <!-- Dealership scene: dusk sky, skyline, lot lights -->
+      <div class="scene scene-auto">
+        <div class="layer sky" data-speed="0.15"></div>
+        <div class="layer sun" data-speed="0.3"></div>
+        <svg class="layer skyline" data-speed="0.22" viewBox="0 0 1440 320" preserveAspectRatio="xMidYMax slice">
+          <path fill="currentColor" d="M0 320V210h60v-40h40v60h50V120h70v110h40v-70h60v-40h30v90h50V90h80v140h40v-60h70v70h50V140h40V60h60v170h40v-50h60v-80h50v110h40V100h70v130h50v-60h60v60h40V150h60v80h40v90z"/>
+        </svg>
+        <div class="layer road" data-speed="0.05"></div>
+      </div>
+      <!-- Cafe scene: warm wall, pendant lamps, window -->
+      <div class="scene scene-cafe">
+        <div class="layer wall" data-speed="0.15"></div>
+        <div class="layer window" data-speed="0.25"></div>
+        <div class="layer lamps" data-speed="0.4"><i></i><i></i><i></i></div>
+        <div class="layer counter" data-speed="0.05"></div>
+      </div>
+      <div class="hero-scrim"></div>
+    </div>
+
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <p class="pill"><span class="dot"></span><span data-k="heroPill">Customers only · $300 per friend, no limit</span></p>
+        <h1 data-k="heroTitle">Love your car? Get paid to say so.</h1>
+        <p class="lead" data-k="heroLead">Send a friend our way. When they drive home in their next car, you get $300 cash and they get $500 off.</p>
+        <div class="cta-row">
+          <button class="btn btn-primary btn-lg" data-open="link">Get my referral link</button>
+          <button class="btn btn-glass btn-lg" data-open="refer">Refer someone now</button>
+        </div>
+        <ul class="trust">
+          <li data-k="trust1">Paid within 7 days</li>
+          <li data-k="trust2">No sign-up fee, ever</li>
+          <li data-k="trust3">Takes 30 seconds</li>
+        </ul>
+      </div>
+
+      <div class="hero-cards" data-speed="-0.08">
+        <div class="float-card main">
+          <div class="fc-top"><span class="avatar" style="--h:150" data-k="feedInitials">MR</span><div><b data-k="feedName">Maria R. just got paid</b><small data-k="feedSub">Her coworker bought a 2021 RAV4</small></div></div>
+          <div class="fc-amount" data-k="feedAmount">+$300</div>
+          <div class="fc-bar"><span></span></div>
+          <small class="fc-foot" data-k="feedFoot">2 of 3 referrals to your $1,000 bonus</small>
+        </div>
+        <div class="float-card mini">
+          <span class="mini-icon">🎁</span><span data-k="miniCard">Your friend saves $500</span>
+        </div>
+      </div>
+    </div>
+    <a class="scroll-cue" href="#how" aria-label="Scroll to how it works"><span></span></a>
+  </section>
+
+  <!-- 2. HOW IT WORKS -->
+  <section class="how" id="how">
+    <div class="section-head reveal">
+      <p class="eyebrow">How it works</p>
+      <h2>Three steps. About a minute of your time.</h2>
+      <p>No forms to mail, no points to track. We do the paperwork, you collect.</p>
+    </div>
+    <ol class="steps">
+      <li class="step reveal">
+        <span class="step-num">1</span>
+        <div class="step-icon"><svg viewBox="0 0 24 24"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg></div>
+        <h3>Grab your link</h3>
+        <p data-k="step1">Enter your name and phone. Your personal link is ready instantly.</p>
+      </li>
+      <li class="step reveal">
+        <span class="step-num">2</span>
+        <div class="step-icon"><svg viewBox="0 0 24 24"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7M16 6l-4-4-4 4M12 2v13"/></svg></div>
+        <h3>Share it your way</h3>
+        <p data-k="step2">Text it, post it, or just tell a friend your name. We'll know it was you.</p>
+      </li>
+      <li class="step reveal">
+        <span class="step-num">3</span>
+        <div class="step-icon"><svg viewBox="0 0 24 24"><path d="M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div>
+        <h3>Get rewarded</h3>
+        <p data-k="step3">When your friend buys, $300 lands in your account. They save $500 at signing.</p>
+      </li>
+    </ol>
+  </section>
+
+  <!-- 3. REWARDS -->
+  <section class="rewards" id="rewards">
+    <div class="rewards-bg" data-speed="0.2" aria-hidden="true"></div>
+    <div class="section-head reveal">
+      <p class="eyebrow">The rewards</p>
+      <h2>Everybody wins. You win the most.</h2>
+      <p data-k="rewardsLead">Real money for you, a real discount for them. Stack referrals to unlock the big one.</p>
+    </div>
+    <div class="reward-grid">
+      <article class="reward reveal">
+        <p class="reward-who">For you</p>
+        <div class="reward-big" data-k="r1Big">$300</div>
+        <p class="reward-what" data-k="r1What">cash for every friend who buys</p>
+        <ul class="checks">
+          <li data-k="r1a">Paid by check, Zelle or Venmo</li>
+          <li data-k="r1b">No cap on how many you refer</li>
+          <li data-k="r1c">Or take $400 in service credit</li>
+        </ul>
+      </article>
+      <article class="reward featured reveal">
+        <span class="badge">Best reward</span>
+        <p class="reward-who" data-k="r2Who">Refer 3 in a year</p>
+        <div class="reward-big" data-k="r2Big">$1,000</div>
+        <p class="reward-what" data-k="r2What">bonus on top of your $300 each</p>
+        <ul class="checks">
+          <li data-k="r2a">That's $1,900 for three friends</li>
+          <li data-k="r2b">VIP status: free oil changes for life</li>
+          <li data-k="r2c">First look at new arrivals</li>
+        </ul>
+        <button class="btn btn-light" data-open="link">Start my streak</button>
+      </article>
+      <article class="reward reveal">
+        <p class="reward-who">For your friend</p>
+        <div class="reward-big" data-k="r3Big">$500</div>
+        <p class="reward-what" data-k="r3What">off any vehicle on the lot</p>
+        <ul class="checks">
+          <li data-k="r3a">Stacks with most offers</li>
+          <li data-k="r3b">Free 150-point inspection report</li>
+          <li data-k="r3c">A salesperson who already knows them</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <!-- 4. SOCIAL PROOF -->
+  <section class="stories" id="stories">
+    <div class="section-head reveal">
+      <p class="eyebrow">Real people, real payouts</p>
+      <h2 data-k="storiesTitle">Neighbors are already cashing in.</h2>
+    </div>
+    <div class="quotes">
+      <figure class="quote reveal">
+        <div class="stars" aria-label="5 stars">★★★★★</div>
+        <blockquote data-k="q1">"I sent my sister and my brother-in-law. Two cars, $600, and they thanked <em>me</em>. Easiest money I've made."</blockquote>
+        <figcaption><span class="avatar" style="--h:12" data-k="q1i">DT</span><span><b data-k="q1n">Denise T.</b><small data-k="q1m">Referred 2 · earned $600</small></span></figcaption>
+      </figure>
+      <figure class="quote reveal">
+        <div class="stars" aria-label="5 stars">★★★★★</div>
+        <blockquote data-k="q2">"I posted my link once on Facebook. Three people from my church bought. The $1,000 bonus paid for my kid's braces."</blockquote>
+        <figcaption><span class="avatar" style="--h:210" data-k="q2i">MO</span><span><b data-k="q2n">Marcus O.</b><small data-k="q2m">Referred 3 · earned $1,900</small></span></figcaption>
+      </figure>
+      <figure class="quote reveal">
+        <div class="stars" aria-label="5 stars">★★★★★</div>
+        <blockquote data-k="q3">"My buddy saved $500 and I got paid the same week. No catch, no runaround."</blockquote>
+        <figcaption><span class="avatar" style="--h:280" data-k="q3i">JL</span><span><b data-k="q3n">Jae L.</b><small data-k="q3m">Referred 1 · earned $300</small></span></figcaption>
+      </figure>
+    </div>
+    <div class="stat-row reveal">
+      <div><b data-k="s1">$84,600</b><span data-k="s1l">paid to customers this year</span></div>
+      <div><b data-k="s2">282</b><span data-k="s2l">friends sent our way</span></div>
+      <div><b data-k="s3">6 days</b><span data-k="s3l">average time to payout</span></div>
+    </div>
+  </section>
+
+  <!-- 5. WHY REFER -->
+  <section class="why" id="why">
+    <div class="why-bg" aria-hidden="true">
+      <div class="why-photo" data-speed="0.2"></div>
+      <div class="why-shade"></div>
+    </div>
+    <div class="why-inner">
+      <div class="section-head light reveal">
+        <p class="eyebrow">Why refer</p>
+        <h2 data-k="whyTitle">You already recommend us. Now it pays.</h2>
+      </div>
+      <div class="why-grid">
+        <div class="why-item reveal"><span>🤝</span><h3 data-k="w1t">Look out for your people</h3><p data-k="w1">Car shopping is stressful. Send friends somewhere you trust and skip the horror stories.</p></div>
+        <div class="why-item reveal"><span>💸</span><h3 data-k="w2t">Easy money, fast</h3><p data-k="w2">No quotas, no selling. One text could be $300 in your pocket by next week.</p></div>
+        <div class="why-item reveal"><span>⭐</span><h3 data-k="w3t">Perks nobody else gets</h3><p data-k="w3">VIP referrers get free oil changes for life and first look at new trade-ins.</p></div>
+        <div class="why-item reveal"><span>📍</span><h3 data-k="w4t">Keep it local</h3><p data-k="w4">Every referral keeps a family-owned business on your block growing.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. FINAL CTA + FOOTER -->
+  <section class="final" id="final">
+    <div class="final-card reveal">
+      <div class="final-glow" data-speed="-0.15" aria-hidden="true"></div>
+      <h2 data-k="finalTitle">Someone you know needs a car this month.</h2>
+      <p data-k="finalLead">Send them your link today. You get $300, they get $500 off, and everyone drives home happy.</p>
+      <div class="cta-row center">
+        <button class="btn btn-primary btn-lg" data-open="link">Get your link</button>
+        <button class="btn btn-ghost btn-lg" data-open="refer">Refer someone now</button>
+      </div>
+      <p class="urgency" data-k="urgency">December bonus: refer before Dec 31 and get an extra $50 per sale.</p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="foot-brand"><span class="logo-mark" data-k="logoMark">L</span><span data-k="name">Lakeshore Pre-Owned</span></div>
+    <p class="fine" data-k="fine">Reward paid after the referred customer completes a vehicle purchase and funding is final. Referred customer must be new to Lakeshore Pre-Owned and name the referrer before signing. Not valid for employee or dealer-to-dealer purchases. $1,000 bonus counts purchases in a rolling 12 months. Program can change or end at any time.</p>
+    <p class="foot-links"><a href="#rules" data-open="rules">Program rules</a><a href="#top">Back to top</a><span>Powered by Ref</span></p>
+  </footer>
+
+  <!-- Dialogs -->
+  <dialog class="modal" id="dlg-link">
+    <form method="dialog" class="modal-body" id="form-link">
+      <button class="close" value="cancel" aria-label="Close">×</button>
+      <div class="step-a">
+        <h3>Get your referral link</h3>
+        <p class="muted">We'll text you when a friend uses it.</p>
+        <label>Your name<input name="name" required autocomplete="name" placeholder="First and last name" /></label>
+        <label>Mobile number<input name="phone" required type="tel" autocomplete="tel" placeholder="(312) 555-0142" /></label>
+        <button class="btn btn-primary btn-block" type="submit" value="go">Create my link</button>
+      </div>
+      <div class="step-b" hidden>
+        <h3>You're in, <span id="link-first"></span>. 🎉</h3>
+        <p class="muted">Share this link. Anyone who uses it is tagged to you.</p>
+        <div class="link-box"><input id="link-out" readonly /><button type="button" class="btn btn-primary btn-sm" id="link-copy">Copy</button></div>
+        <div class="share-row">
+          <a class="share" id="share-sms">💬 Text</a>
+          <a class="share" id="share-email">✉️ Email</a>
+          <a class="share" id="share-fb" target="_blank" rel="noopener">📣 Facebook</a>
+          <button type="button" class="share" id="share-native" hidden>⋯ More</button>
+        </div>
+      </div>
+      <p class="demo-note">Sample page: links are made in your browser and nothing is saved.</p>
+    </form>
+  </dialog>
+
+  <dialog class="modal" id="dlg-refer">
+    <form method="dialog" class="modal-body" id="form-refer">
+      <button class="close" value="cancel" aria-label="Close">×</button>
+      <div class="step-a">
+        <h3>Refer someone now</h3>
+        <p class="muted" data-k="referLead">Give us their info and we'll reach out personally. No pressure, promise.</p>
+        <label>Your name<input name="you" required autocomplete="name" /></label>
+        <label>Friend's name<input name="friend" required /></label>
+        <label>Friend's phone or email<input name="contact" required /></label>
+        <label><span data-k="referAsk">What are they looking for?</span><input name="note" data-k-placeholder="referHint" placeholder="e.g. SUV under $25k, needs 3 rows" /></label>
+        <button class="btn btn-primary btn-block" type="submit" value="go">Send referral</button>
+      </div>
+      <div class="step-b" hidden>
+        <h3>Sent. Nice work! 🙌</h3>
+        <p class="muted" data-k="referDone">We'll reach out to your friend within one business day and text you when they buy.</p>
+        <button class="btn btn-ghost btn-block" value="cancel">Done</button>
+      </div>
+      <p class="demo-note">Sample page: nothing is sent or saved.</p>
+    </form>
+  </dialog>
+
+  <dialog class="modal" id="dlg-rules">
+    <form method="dialog" class="modal-body">
+      <button class="close" value="cancel" aria-label="Close">×</button>
+      <h3>Program rules</h3>
+      <p class="muted" data-k="fine"></p>
+    </form>
+  </dialog>
+
+  <script src="/refer.js"></script>
+</body>
+</html>
