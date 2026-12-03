@@ -293,3 +293,25 @@ func TestResetPasswordCLI(t *testing.T) {
 		t.Fatal("reset of unknown email succeeded")
 	}
 }
+
+func TestDemoAccountList(t *testing.T) {
+	srv, _ := newTestApp(t, true)
+	register(t, srv, "real@example.com", "long enough")
+	res, err := http.Get(srv.URL + "/api/users")
+	if err != nil {
+		t.Fatal(err)
+	}
+	defer res.Body.Close()
+	var users []map[string]any
+	if err := json.NewDecoder(res.Body).Decode(&users); err != nil || res.StatusCode != 200 {
+		t.Fatalf("list: %d %v", res.StatusCode, err)
+	}
+	if len(users) != 4 {
+		t.Fatalf("want the 4 sample accounts, got %d", len(users))
+	}
+	for _, u := range users {
+		if u["demo"] != true {
+			t.Fatalf("real account in demo list: %v", u)
+		}
+	}
+}
