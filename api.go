@@ -260,7 +260,7 @@ func (a *App) listUsers(w http.ResponseWriter, r *http.Request) {
 		writeJSON(w, users)
 		return
 	}
-	rows, err := a.db.Query(`SELECT ` + userCols + ` FROM users u LEFT JOIN dealerships d ON d.id = u.dealership_id WHERE u.is_demo = 1'' ORDER BY u.id`)
+	rows, err := a.db.Query(`SELECT ` + userCols + ` FROM users u LEFT JOIN dealerships d ON d.id = u.dealership_id WHERE u.is_demo = 1 ORDER BY u.id`)
 	if err != nil {
 		writeErr(w, err)
 		return

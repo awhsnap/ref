@@ -62,9 +62,13 @@ function closeModal() { document.querySelector(".modal-bg")?.remove(); }
 async function boot() {
   state.cfg = await fetch("/api/auth/config").then((r) => r.json());
   document.querySelectorAll("#tabs button").forEach((b) => (b.onclick = () => go(b.dataset.view)));
+  // Links from the landing page: /app#demo opens the demo, /app#signup the sign-up form.
+  const hash = location.hash.slice(1);
+  if (hash) history.replaceState(null, "", location.pathname);
+  if (hash === "demo" && state.cfg.demo) localStorage.setItem("demoUser", "1");
   let me = null;
   try { me = await api("/api/me"); } catch { localStorage.removeItem("demoUser"); }
-  if (!me) return renderSignIn();
+  if (!me) return renderSignIn(hash === "signup" ? "signup" : "login");
   state.user = me;
   route();
 }
@@ -91,7 +95,7 @@ async function startApp() {
       <button class="btn small" id="exit-demo">Exit demo</button>`;
     $("#user-switch").value = state.user.id;
     $("#user-switch").onchange = () => setUser(Number($("#user-switch").value));
-    $("#exit-demo").onclick = () => { localStorage.removeItem("demoUser"); location.href = "/"; };
+    $("#exit-demo").onclick = () => { localStorage.removeItem("demoUser"); location.href = "/app"; };
   } else {
     state.users = [state.user];
     if (state.user.role === "manager") {
@@ -110,7 +114,7 @@ async function startApp() {
 async function signOut() {
   localStorage.removeItem("demoUser");
   await fetch("/auth/logout", { method: "POST", headers: { "Content-Type": "application/json" } }).catch(() => {});
-  location.href = "/";
+  location.href = "/app";
 }
 
 async function setUser(id) {

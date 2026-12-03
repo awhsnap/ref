@@ -8,6 +8,12 @@ The calendar is the main screen. It shows every planned text, email and post, pl
 |---|---|
 | ![Month calendar](docs/calendar-month.png) | ![Today on phone](docs/today-mobile.png) |
 
+## Website layout
+
+- `/` is the public **landing page** (`static/landing.html`, `landing.css`, `landing.js`). It's a parallax marketing page that pitches Referral Desk as a branded referral program for any business: car dealers, restaurants, salons, home services and more. Its buttons link to `/app#signup` (opens the sign-up form) and `/app#demo` (opens the demo).
+- `/app` is the app itself.
+- `/r/<code>` is a customer's public referral page.
+
 ## What's in the demo
 
 - **Calendar:** Today, Week and Month views. Tap anything to edit the message, move the date, skip it or send it.
@@ -49,7 +55,7 @@ Requires Go 1.26 or newer.
 
 ```sh
 go run .
-# open http://localhost:8080
+# open http://localhost:8080 (landing page) or http://localhost:8080/app
 ```
 
 A `ref.db` SQLite file is created and filled with sample data on first run. Delete it to start fresh.
