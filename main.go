@@ -62,6 +62,16 @@ func main() {
 	static, _ := fs.Sub(staticFiles, "static")
 	mux := http.NewServeMux()
 	app.routes(mux)
+	// "/" is the marketing landing page; the app itself lives at /app.
+	mux.HandleFunc("GET /{$}", func(w http.ResponseWriter, r *http.Request) {
+		http.ServeFileFS(w, r, static, "landing.html")
+	})
+	mux.HandleFunc("GET /refer", func(w http.ResponseWriter, r *http.Request) {
+		http.ServeFileFS(w, r, static, "refer.html")
+	})
+	mux.HandleFunc("GET /app", func(w http.ResponseWriter, r *http.Request) {
+		http.ServeFileFS(w, r, static, "index.html")
+	})
 	mux.Handle("GET /", http.FileServer(http.FS(static)))
 
 	log.Printf("listening on %s (db %s)", addr, dbPath)
