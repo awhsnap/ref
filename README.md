@@ -13,6 +13,18 @@ The calendar is the main screen. It shows every planned text, email and post, pl
 - `/` is the public **landing page** (`static/landing.html`, `landing.css`, `landing.js`). It's a parallax marketing page that pitches Referral Desk as a branded referral program for any business: car dealers, restaurants, salons, home services and more. Its buttons link to `/app#signup` (opens the sign-up form) and `/app#demo` (opens the demo).
 - `/app` is the app itself.
 - `/r/<code>` is a customer's public referral page.
+- `/refer` is a sample **customer-facing referral program page** a business would send its customers (`static/refer.html`, `refer.css`, `refer.js`). It has two made-up businesses: `/refer` is Lakeshore Pre-Owned (car dealership) and `/refer?biz=cafe` is Corner 41 Cafe. All copy for a business lives in the `PRESETS` object in `refer.js`, so adding a salon or a plumber is one more entry. The "Get my referral link" and "Refer someone now" forms are front-end only for now: links are made in the browser and nothing is saved.
+
+### Image ideas for the referral page backgrounds
+
+The page ships with drawn CSS scenes so it needs no stock photos. To use real photos, set a `background-image` on `.sky` (hero) and `.why-photo` (Why refer). Good concepts:
+
+1. **Hero, dealership:** golden-hour shot of a clean pre-owned lot, rows of cars with the city skyline behind, shallow depth of field.
+2. **Hero, cafe:** warm interior with pendant lights, two friends laughing over coffee at a window table, steam visible.
+3. **Why refer, dealership:** a family handing over keys or loading a car in their driveway, candid and happy.
+4. **Why refer, cafe:** overhead shot of a shared brunch table with many hands reaching for plates.
+
+Keep a dark scrim over any photo so the white text stays readable.
 
 ## What's in the demo
 
